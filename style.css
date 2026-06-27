@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Figtree", sans-serif;
+  font-weight: 500;
+  background-color: hsl(47, 88%, 63%);
+  color: hsl(0, 0%, 3%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: hsl(47, 88%, 63%);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  margin-bottom: 0.2rem;
+}
+
+.container {
+  display: flex;
+  width: 20rem;
+  min-height: 28rem;
+  max-width: 100%;
+  background-color: hsl(0, 0%, 100%);
+  border-radius: 1rem;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.25rem;
+  border: 1px solid hsl(0, 0%, 3%);
+  box-shadow: 8px 8px 0 0 hsl(0, 0%, 3%);
+  box-sizing: border-box;
+}
+
+.illustration-img {
+  width: 100%;
+  height: auto;
+  border-radius: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+p{
+  font-size: 0.875rem;
+  /* line-height: 1.5; */
+  margin-bottom: 0.02rem;
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin-bottom: 1rem;
+  color: hsl(0, 0%, 42%);
+}
+
+.author {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.author > .author-img {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+}
+
+.author > span {
+  font-size: 0.875rem;
+  font-weight: 700;
+  padding-top: 0;
+  line-height: 1;
+}
